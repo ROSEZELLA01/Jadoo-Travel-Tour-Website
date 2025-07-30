@@ -1,0 +1,105 @@
+.service-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 552px;
+    padding: 0 12rem; 
+    position: relative;
+    margin-top: 6rem;   
+    gap:6rem; 
+    justify-content: center;
+}
+.vector-img{
+    position:absolute;
+    object-fit: contain;
+    right: 12rem;
+    top: 0;
+}
+.service-subheading{
+    font-size: 1.8rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    color: #5E6282;
+    line-height: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.service-heading{
+    font-family: 'Volkhov';
+    font-size: 5rem;
+    font-weight: 600;
+    color: #14183E;
+    line-height: 100%;
+    text-align: center;
+}
+
+.service-cards{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+   justify-content:center;
+   align-content:flex-start;
+}
+
+.service-card{
+    width:fit-content;
+    height:314px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   padding:0;
+    background-color: #ffffff;
+    border-radius: 3.6rem;
+    position:relative;
+   
+}
+.service-card:hover{
+    width: 267px;
+    height: 314px;
+       box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+        padding: 1.6rem 0.8rem;
+}
+
+.service-card:after{
+    content:"";
+position:absolute;
+    width: 80px;
+    height:80px;
+    border-radius: 3rem 0 1rem 0;
+    bottom:-20px;
+    left:-35px;
+    background-color: #DF6951;
+    transition: all 0.3s ease-in-out;
+    z-index: -1;
+    display:none;
+}
+.service-card:hover:after{
+    display:block;
+    
+}
+.service-card-img{
+    width:70px;
+    height: 70px;
+    object-fit: contain;
+    object-position: center;
+    margin-bottom: 1.5rem;
+}
+.plane{
+    object-fit: contain;
+    transform: scale(1.5);
+}
+.service-card-heading{
+    font: 600 18px/100%;
+    font-family: 'Poppins', sans-serif;
+    color: #5E6282;
+      margin-bottom: 1.5rem; 
+}
+.service-card-text{
+    font: 500 16px/26px;
+    font-family: 'Poppins', sans-serif;
+    color: #5E6282;
+    text-align:center;
+    width:181px;
+}
