@@ -1,3 +1,11 @@
+.destination{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 80px;
+}
 .top-destinations-subheading{
       font-size: 1.8rem;
     font-weight: 600;
@@ -18,15 +26,18 @@
 }
 
 .top-destinations-cards{
+    width: 100%;
     display:grid;
     grid-template-columns:repeat(3,1fr);
     grid-template-rows:  repeat(1, 457px);
     justify-content: center;
+    gap: 60px;
 }
 .top-destinations-card{
+   width: 100%;
     background: url("../img/images/Rectangle 14 (2).png");
-    background-size:fill;
     background-repeat: no-repeat;
+    border-radius:32px;
 
 }
 .top-destinations-card1{
