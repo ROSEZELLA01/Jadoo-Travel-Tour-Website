@@ -1,0 +1,34 @@
+.top-destinations-subheading{
+      font-size: 1.8rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    color: #5E6282;
+    line-height: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.top-destinations-heading{
+    font-family: 'Volkhov';
+    font-size: 5rem;
+    font-weight: 600;
+    color: #14183E;
+    line-height: 100%;
+    text-align: center;
+}
+
+.top-destinations-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:  repeat(1, 457px);
+    justify-content: center;
+}
+.top-destinations-card{
+    background: url("../img/images/Rectangle 14 (2).png");
+    background-size:fill;
+    background-repeat: no-repeat;
+
+}
+.top-destinations-card1{
+    background: url("../img/images/Rectangle\ 14\ \(1\).png")
+}

@@ -1,6 +1,6 @@
-@import url("./layout/nav.css");
-@import url("./layout/service.css");
-@import url("./layout/destination.css");
+@import url("../layout/nav.css");
+@import url("../layout/service.css");
+@import url("../layout/destination.css");
 /* Reset some default styles */
 * {
   margin: 0;
@@ -23,6 +23,7 @@ body {
   font-size: 1.6rem; /* 16px */
   line-height: 3rem;
   color: #5e6282;
+  padding-bottom:400px;
 }
 
 /* SMALL MOBILE PHONES */
