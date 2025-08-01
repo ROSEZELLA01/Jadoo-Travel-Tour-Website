@@ -5,6 +5,7 @@
     justify-content: center;
     align-items: center;
     padding: 40px 80px;
+    position: relative;
 }
 .top-destinations-subheading{
       font-size: 1.8rem;
@@ -49,8 +50,8 @@
 .top-destinations-text{
     display: flex;
     flex-direction: column;
-    height: 10rem;
-    padding: 1.6rem 0.8rem;
+    height: 13rem;
+    padding: 2.8rem 2rem;
     gap: 2rem;
     background-color: #fff;
     border-radius: 0 0 3.2rem 3.2rem;
@@ -62,12 +63,32 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    font-size: 1.8rem;
    
 }
 .location{
     color: #000;
-    font-size: 1.6rem;
+   width: 20px;
+   height: 20px;
+    margin-right: 14px;
 }
-.top-destinations-card1{
-    background: url("../img/images/Rectangle\ 14\ \(1\).png")
+.top-destinations-card:nth-of-type(2){
+    background: url("../img/images/Rectangle\ 14.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.top-destinations-card:nth-of-type(3){
+    background: url("../img/images/Rectangle\ 14\ \(1\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.decore-image{
+    position: absolute;
+    bottom:10rem;
+    right: 2rem;
+    width: 9.6rem;
+    height: 25.4rem;
+    z-index: -1;
+    object-fit: cover;
 }
