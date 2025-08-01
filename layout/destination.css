@@ -37,8 +37,36 @@
    width: 100%;
     background: url("../img/images/Rectangle 14 (2).png");
     background-repeat: no-repeat;
+    background-size: cover;
     border-radius:32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    box-shadow: 0px 1.85px 3.15px #0000001f, 0px 8.15px 6.52px #00000018;
 
+}
+
+.top-destinations-text{
+    display: flex;
+    flex-direction: column;
+    height: 10rem;
+    padding: 1.6rem 0.8rem;
+    gap: 2rem;
+    background-color: #fff;
+    border-radius: 0 0 3.2rem 3.2rem;
+    width: 100%;
+    font: 500 1.6rem/125% 'Poppins', sans-serif;
+    color: #5E6282;
+}
+.top-destinations-text-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.location{
+    color: #000;
+    font-size: 1.6rem;
 }
 .top-destinations-card1{
     background: url("../img/images/Rectangle\ 14\ \(1\).png")
