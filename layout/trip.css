@@ -1,0 +1,62 @@
+.trip-container{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    /* height: 552px; */
+    padding: 0 8rem 4rem; 
+    position: relative;
+    margin-top: 8rem;   
+    gap: 4rem; 
+    justify-content: center;
+}
+.trip-image{
+    width: 50%;
+    position: relative;
+
+}
+
+.shadow-div{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: #59b0e6;
+    box-shadow: 10px 10px 80px 80px #59b0e641;
+    z-index: -1;
+    top: 2%;
+    right: 35%;
+    /* filter:opacity(10%) */
+}
+.trip-img{
+width: 100%;
+height: fit-content;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.trip{
+    display:flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.trip-text{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+     
+}
+
+.trip-text-subheading{
+   font-size: 18px;
+   font-weight: 500;
+   color: #5E6282;
+   font-family: "Poppins", sans-serif;
+}
+
+.trip-text-heading{
+       font-family: "Volkhov", serif;
+       font-weight: 700;
+       line-height: 100%;
+       color:#14183E;
+       font-size: 50px;
+}
