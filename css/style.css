@@ -2,13 +2,23 @@
 @import url("../layout/service.css");
 @import url("../layout/destination.css");
 @import url("../layout/trip.css");
+@import url("../layout/testimonial.css");
+
 /* Reset some default styles */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
+:root {
+  --primary-color: #181e4b;
+  --secondary-color: #df6951;
+  --accent-color: #f1a501;
+  --text-color: #5e6282;
+  --background-color: #ffffff;
+  --font-family: "Poppins", sans-serif;
+  --heading-font-family: "Volkhov", serif;
+}
 /* 16px = 100%
 10px = 1000/16 = 62.5% */
 
