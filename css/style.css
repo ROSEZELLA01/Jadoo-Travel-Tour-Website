@@ -5,6 +5,7 @@
 @import url("../layout/testimonial.css");
 @import url("../layout/partners.css");
 @import url("../layout/subscribe.css");
+@import url("../layout/footer.css");
 
 /* Reset some default styles */
 * {
@@ -36,7 +37,7 @@ body {
   font-size: 1.6rem; /* 16px */
   line-height: 3rem;
   color: #5e6282;
-  padding-bottom:400px;
+  padding-bottom:00px;
 }
 
 /* SMALL MOBILE PHONES */

@@ -21,6 +21,7 @@
     flex-direction: column; 
     justify-content: space-between;
     position: relative;
+    /* clip-path: margin-box; */
 }
 
 .subscribe-heading{
@@ -30,6 +31,7 @@
     font-family: 'Poppins', sans-serif;
     color: #5E6282;
     text-align: center;
+    z-index: 1;
 }
 
 .subscribe-form{
@@ -38,6 +40,7 @@
     align-items: center;
     justify-content: center;
     gap: 2.4rem;
+    z-index: 1;
 }
 .subscribe-input{
     width: 42.1rem;
@@ -54,6 +57,7 @@
     flex-direction: row;
     gap: 1.4rem;
     align-items: center;
+    
 }
 
 .subscribe-input-field{
@@ -89,4 +93,41 @@ background: linear-gradient(90deg, #FF7D68 0%, #FF946D 100%);
 
 .subscribe-button:hover{
     background: linear-gradient(90deg, #F1A501 0%, #F1A501 100%);
+}
+
+.subscribe-image{
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width:389px;
+    height: 397px;
+    object-fit: cover;
+    /* z-index: -1; */
+}
+.subscribe-image-2{
+    position: absolute;
+   top: 0px;
+    right: 0;
+    width:264px;
+    height: 351px;
+    object-fit: cover;
+    /* z-index: -1; */
+}
+.subscribe-image-3{
+    position: absolute;
+   top: -13px;
+    right: -20px;
+    width:70px;
+    height: 70px;
+    object-fit: cover;
+    z-index: 3;
+}
+.subscribe-image-4{
+    position: absolute;
+   bottom: -70px;
+    right: -75px;
+    width:145px;
+    height: 155px;
+    object-fit: contain;
+    z-index: 0;
 }
