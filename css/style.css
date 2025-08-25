@@ -1,11 +1,11 @@
-@import url("../layout/nav.css");
-@import url("../layout/service.css");
-@import url("../layout/destination.css");
-@import url("../layout/trip.css");
-@import url("../layout/testimonial.css");
-@import url("../layout/partners.css");
-@import url("../layout/subscribe.css");
-@import url("../layout/footer.css");
+@import url("./nav.css");
+@import url("./service.css");
+@import url("./destination.css");
+@import url("./trip.css");
+@import url("./testimonial.css");
+@import url("./partners.css");
+@import url("./subscribe.css");
+@import url("./footer.css");
 
 /* Reset some default styles */
 * {
@@ -43,7 +43,7 @@ body {
 /* SMALL MOBILE PHONES */
 @media screen and (max-width: 400px) {
   .hero {
-    padding: 2rem;
+    padding:8rem 2rem 2rem;
     background-image: url("../img/bg/hero_bg.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -147,7 +147,7 @@ body {
 /* MEDIUM MOBILE PHONES */
 @media screen and (min-width: 400px) {
   .hero {
-    padding: 4rem 2rem;
+    padding: 8rem 2rem 4rem 2rem;
     background-image: url("../img/bg/hero_bg.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -307,7 +307,7 @@ body {
 /* BIG MOBILE PHONES */
 @media screen and (min-width: 600px) {
   .hero {
-    padding: 4rem;
+    padding: 8rem 4rem 4rem;
     background-image: url("../img/bg/hero_bg.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -517,7 +517,7 @@ body {
 /* TABLETS LANDSCAPEPHONES */
 @media screen and (min-width: 950px) {
   .hero {
-    padding: 6rem 8rem;
+    padding: 8rem 8rem 6rem;
     background-image: url("../img/bg/hero_bg.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -622,7 +622,7 @@ body {
 /* SMALL DESKTOPS */
 @media screen and (min-width: 1200px) {
   .hero {
-    padding: 8rem 10rem 5rem;
+    padding: 10rem 10rem 5rem;
     background-image: url("../img/bg/hero_bg.png");
     background-size: cover;
     background-repeat: no-repeat;
@@ -711,6 +711,7 @@ body {
     background-repeat: no-repeat;
     background-position: center center;
     height: fit-content;
+    
     /* overflow: hidden; */
   }
 
@@ -719,9 +720,9 @@ body {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: fit-content;
+    width: 1440px;
   justify-self: center;
-    gap: 8rem;
+    gap: 1rem;
   }
 
   .hero-text-box {
@@ -729,7 +730,9 @@ body {
     /* flex-grow: 0;
   flex-shrink: 0;
   flex-basis: 300px; */
+  /* justify-content: flex-start; */
     flex: 0 0 45%;
+    padding-bottom: 120px;
   }
   .hero-subheading {
     color: #df6951;
@@ -777,7 +780,7 @@ body {
     background-color: #d49203;
   }
 
-  .hero-container {
+  .hero-container-img {
     flex: 0 0 45%;
   }
   .hero-image {
