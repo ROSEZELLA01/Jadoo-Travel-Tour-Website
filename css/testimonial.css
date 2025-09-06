@@ -502,6 +502,7 @@
     left: 60px;
     box-shadow: 0 0 0 0 transparent;
     margin-bottom: 8rem;
+    display: none;
 }
 .testimonial-card-pagination{
     width: 14px;
@@ -509,6 +510,7 @@
     object-fit: contain;
     display: none;
 }
+
 }
 @media screen and (max-width: 450px) {
     .testimonial-container{
@@ -603,6 +605,7 @@
     left: 60px;
     box-shadow: 0 0 0 0 transparent;
     margin-bottom: 8rem;
+    display: none;
 }
 .testimonial-card-pagination{
     width: 14px;
@@ -610,6 +613,8 @@
     object-fit: contain;
     display: none;
 }
+
+
 }
     
     

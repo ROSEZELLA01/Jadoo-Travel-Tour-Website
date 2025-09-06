@@ -154,6 +154,7 @@ position:absolute;
     object-fit: contain;
     right: 0rem;
     top: 0;
+    display: none;
 }
 .service-cards{
     display:grid;
@@ -184,6 +185,7 @@ position:absolute;
     object-fit: contain;
     right: 0rem;
     top: -60px;
+    display: none;
 }
 .service-cards{
     display:grid;
@@ -232,6 +234,7 @@ position:absolute;
     object-fit: contain;
     right: 0rem;
     top: -60px;
+    display: none;
 }
 .service-cards{
     display:grid;
